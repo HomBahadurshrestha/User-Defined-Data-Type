@@ -1,0 +1,7 @@
+C:\Users\Lenovo\source\repos\UserDefinedDataTypes\bin\Debug\UserDefinedDataTypes.exe.config
+C:\Users\Lenovo\source\repos\UserDefinedDataTypes\bin\Debug\UserDefinedDataTypes.exe
+C:\Users\Lenovo\source\repos\UserDefinedDataTypes\bin\Debug\UserDefinedDataTypes.pdb
+C:\Users\Lenovo\source\repos\UserDefinedDataTypes\obj\Debug\UserDefinedDataTypes.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\UserDefinedDataTypes\obj\Debug\UserDefinedDataTypes.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\UserDefinedDataTypes\obj\Debug\UserDefinedDataTypes.exe
+C:\Users\Lenovo\source\repos\UserDefinedDataTypes\obj\Debug\UserDefinedDataTypes.pdb
